@@ -1,0 +1,1541 @@
+primeiro teste:
+1 1 0 0 0
+1 1 0 0 0
+Thread 0 incremented count to 1
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 2
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 3
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 4
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 5
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 6
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 7
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 8
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 9
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 10
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 11
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 12
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 13
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 14
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 15
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 16
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 17
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 18
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 19
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 20
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 21
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 22
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 23
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 24
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 25
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 26
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 27
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 28
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 29
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 30
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 31
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 32
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 33
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 34
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 35
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 36
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 37
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 38
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 39
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 40
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 41
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 42
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 43
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 44
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 45
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 46
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 47
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 48
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 49
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 50
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 51
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 52
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 53
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 54
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 55
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 56
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 57
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 58
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 59
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 60
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 61
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 62
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 63
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 64
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 65
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 66
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 67
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 68
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 69
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 70
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 71
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 72
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 73
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 74
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 75
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 76
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 77
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 78
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 79
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 80
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 81
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 82
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 83
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 84
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 85
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 86
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 87
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 88
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 89
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 90
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 91
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 92
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 93
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 94
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 95
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 96
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 97
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 98
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 99
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 100
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 101
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 102
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 103
+segundo teste:
+1 0 0 0 0
+1 1 0 0 0
+Thread 0 incremented count to 1
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 2
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 3
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 4
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 5
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 6
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 7
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 8
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 9
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 10
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 11
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 12
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 13
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 14
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 15
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 16
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 17
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 18
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 19
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 20
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 21
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 22
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 23
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 24
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 25
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 26
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 27
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 28
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 29
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 30
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 31
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 32
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 33
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 34
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 35
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 36
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 37
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 38
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 39
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 40
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 41
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 42
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 43
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 44
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 45
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 46
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 47
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 48
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 49
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 50
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 51
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 52
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 53
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 54
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 55
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 56
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 57
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 58
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 59
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 60
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 61
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 62
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 63
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 64
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 65
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 66
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 67
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 68
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 69
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 70
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 71
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 72
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 73
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 74
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 75
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 76
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 77
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 78
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 79
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 80
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 81
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 82
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 83
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 84
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 85
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 86
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 87
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 88
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 89
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 90
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 91
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 92
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 93
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 94
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 95
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 96
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 97
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 98
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 99
+1 1 1 1 0
+0 0 0 1 0
+Thread 3 incremented count to 100
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 101
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 102
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 103
+terceiro teste:
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 1
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 2
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 3
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 4
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 5
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 6
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 7
+1 0 0 0 0
+1 1 0 0 0
+Thread 0 incremented count to 8
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 9
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 10
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 11
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 12
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 13
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 14
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 15
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 16
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 17
+1 1 0 0 0
+0 1 1 0 0
+Thread 1 incremented count to 18
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 19
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 20
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 21
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 22
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 23
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 24
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 25
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 26
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 27
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 28
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 29
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 30
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 31
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 32
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 33
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 34
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 35
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 36
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 37
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 38
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 39
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 40
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 41
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 42
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 43
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 44
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 45
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 46
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 47
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 48
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 49
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 50
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 51
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 52
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 53
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 54
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 55
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 56
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 57
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 58
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 59
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 60
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 61
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 62
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 63
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 64
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 65
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 66
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 67
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 68
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 69
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 70
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 71
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 72
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 73
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 74
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 75
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 76
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 77
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 78
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 79
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 80
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 81
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 82
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 83
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 84
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 85
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 86
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 87
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 88
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 89
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 90
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 91
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 92
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 93
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 94
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 95
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 96
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 97
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 98
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 99
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 100
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 101
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 102
+quarto teste:
+1 0 0 0 0
+1 1 0 0 0
+Thread 0 incremented count to 1
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 2
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 3
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 4
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 5
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 6
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 7
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 8
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 9
+1 1 0 0 0
+0 1 1 0 0
+Thread 1 incremented count to 10
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 11
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 12
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 13
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 14
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 15
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 16
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 17
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 18
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 19
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 20
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 21
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 22
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 23
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 24
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 25
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 26
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 27
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 28
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 29
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 30
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 31
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 32
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 33
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 34
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 35
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 36
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 37
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 38
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 39
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 40
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 41
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 42
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 43
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 44
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 45
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 46
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 47
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 48
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 49
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 50
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 51
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 52
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 53
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 54
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 55
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 56
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 57
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 58
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 59
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 60
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 61
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 62
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 63
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 64
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 65
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 66
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 67
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 68
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 69
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 70
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 71
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 72
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 73
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 74
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 75
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 76
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 77
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 78
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 79
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 80
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 81
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 82
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 83
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 84
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 85
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 86
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 87
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 88
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 89
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 90
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 91
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 92
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 93
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 94
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 95
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 96
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 97
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 98
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 99
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 100
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 101
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 102
+quinto teste:
+1 0 0 0 0
+1 1 0 0 0
+Thread 0 incremented count to 1
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 2
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 3
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 4
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 5
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 6
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 7
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 8
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 9
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 10
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 11
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 12
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 13
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 14
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 15
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 16
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 17
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 18
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 19
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 20
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 21
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 22
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 23
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 24
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 25
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 26
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 27
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 28
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 29
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 30
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 31
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 32
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 33
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 34
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 35
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 36
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 37
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 38
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 39
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 40
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 41
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 42
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 43
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 44
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 45
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 46
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 47
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 48
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 49
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 50
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 51
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 52
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 53
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 54
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 55
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 56
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 57
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 58
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 59
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 60
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 61
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 62
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 63
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 64
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 65
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 66
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 67
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 68
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 69
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 70
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 71
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 72
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 73
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 74
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 75
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 76
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 77
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 78
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 79
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 80
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 81
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 82
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 83
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 84
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 85
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 86
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 87
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 88
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 89
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 90
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 91
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 92
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 93
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 94
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 95
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 96
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 97
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 98
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 99
+1 1 1 0 0
+0 0 1 0 0
+Thread 2 incremented count to 100
+1 1 0 0 0
+0 1 0 0 0
+Thread 1 incremented count to 101
+1 0 0 0 0
+1 0 0 0 0
+Thread 0 incremented count to 102
