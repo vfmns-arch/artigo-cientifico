@@ -86,16 +86,6 @@ Observa-se que nenhuma execução terminou exatamente no valor esperado de 100. 
 
 O gráfico demonstra que as execuções apresentaram entre duas e três operações excedentes. Embora a diferença seja pequena, ela representa uma violação do limite definido no experimento.
 
-### 3.4 DISCUSSÃO TÉCNICA
-
-A análise do código-fonte permite identificar um possível problema na implementação: a verificação da condição `count < 100` ocorre fora de uma região efetivamente protegida por um mecanismo de sincronização reconhecido pela linguagem.
-
-Além disso, o incremento `++count` é realizado sobre uma variável compartilhada sem o uso de operações atômicas ou mutexes POSIX.
-
-Consequentemente, a existência dos vetores de sinalização não é suficiente para demonstrar que todos os acessos compartilhados estão livres de condições de corrida.
-
-Também é importante considerar que o comportamento observado pode depender do escalonamento das threads e das características do ambiente de execução.
-
 ---
 
 ## 4. CONCLUSÃO
